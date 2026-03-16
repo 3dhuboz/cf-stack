@@ -1,0 +1,20 @@
+name = "cf-stack-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cf-stack-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "cf-stack-images"
+
+[vars]
+ENVIRONMENT = "production"
+
+# Secrets — set these via: npx wrangler secret put <KEY>
+# CLERK_SECRET_KEY
+# RESEND_API_KEY
+# OPENROUTER_API_KEY

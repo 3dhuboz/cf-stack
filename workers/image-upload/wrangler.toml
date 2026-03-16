@@ -1,0 +1,9 @@
+name = "cf-stack-image-upload"
+main = "src/index.ts"
+compatibility_date = "2024-09-01"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "cf-stack-images"
+
+# Secrets — set via: npx wrangler secret put UPLOAD_SECRET
